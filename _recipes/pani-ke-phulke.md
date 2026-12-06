@@ -79,7 +79,10 @@ ingredients_en:
       - qty: 0.25
         unit: teaspoons
         name: Baking soda
-      - name: Oil, for frying
+      - qty:
+        unit:
+        name: Oil, for frying
+        scale: false
 
 ingredients_hi:
   - heading: ताज़ी जड़ी-बूटियाँ और सुगंधित सामग्री
@@ -141,7 +144,10 @@ ingredients_hi:
       - qty: 0.25
         unit: छोटा चम्मच
         name: बेकिंग सोडा
-      - name: तेल, तलने के लिए
+      - qty:
+        unit:
+        name: तेल, तलने के लिए
+        scale: false
 
 steps_en:
   - title: How to Cook
