@@ -5,7 +5,7 @@ title_hi: "Cajun Potatoes"
 filter_title: "Cajun Potatoes"
 lang_default: en
 show_language_change_btn: true
-published: false
+published: true
 prep_time: 25 minutes
 cook_time: 15 minutes
 total_time: 40   # in minutes for filter

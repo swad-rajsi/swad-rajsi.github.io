@@ -5,7 +5,7 @@ title_hi: "Pani Ke Phulke"
 filter_title: "Pani Ke Phulke"
 lang_default: en
 show_language_change_btn: true
-published: false
+published: true
 prep_time: 1 hour 15 minutes
 cook_time: 15 minutes
 total_time: 90   # in minutes for filter

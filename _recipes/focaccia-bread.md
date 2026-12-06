@@ -5,7 +5,7 @@ title_hi: "Focaccia Bread"
 filter_title: "Focaccia Bread"
 lang_default: en
 show_language_change_btn: true
-published: false
+published: true
 prep_time: 1 hour 20 minutes
 cook_time: 30 minutes
 total_time: 110   # in minutes for filter
